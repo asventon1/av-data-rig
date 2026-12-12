@@ -1,0 +1,10 @@
+{
+  "iface": "can0",
+  "bitrate": 500000,
+  "timestamp_clock": "CLOCK_REALTIME",
+  "realtime_minus_monotonic_ns_start": 1796616481812619432,
+  "realtime_minus_monotonic_ns_end": 1796616481812619721,
+  "frames": 1752314,
+  "dropped": 0,
+  "duration_s": 1118.474
+}
